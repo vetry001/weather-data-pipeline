@@ -4,6 +4,9 @@ A near-real-time data engineering pipeline that collects weather observations fo
 
 ## Architecture
 
+<img width="1279" height="547" alt="design" src="https://github.com/user-attachments/assets/092b86bb-effc-4a62-abfb-af05b1a9814b" />
+
+
 ```text
 Open-Meteo Current Weather API
             |
